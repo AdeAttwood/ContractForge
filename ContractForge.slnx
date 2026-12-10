@@ -1,0 +1,18 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="src/ContractForge.Cli/ContractForge.Cli.csproj" />
+    <Project Path="src/ContractForge.Core/ContractForge.Core.csproj" />
+    <Project Path="src/ContractForge.Lsp/ContractForge.Lsp.csproj" />
+    <Project Path="src/ContractForge.ThriftParser/ContractForge.ThriftParser.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/ContractForge.Cli.Test/ContractForge.Cli.Test.csproj" />
+    <Project Path="test/ContractForge.Core.Test/ContractForge.Core.Test.csproj" />
+    <Project Path="test/ContractForge.Lsp.Test/ContractForge.Lsp.Test.csproj" />
+  </Folder>
+</Solution>
