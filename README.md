@@ -16,7 +16,7 @@ TypeScript, enabling seamless cross-language RPC communication.
 
 1. Clone the repository:
    `git clone https://github.com/AdeAttwood/ContractForge.git`
-1. Build the solution: `dotnet build ContractForge.sln`
+1. Build the solution: `dotnet build ContractForge.slnx`
 
 ## Usage
 
